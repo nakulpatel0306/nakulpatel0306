@@ -4,9 +4,11 @@
 
 Full-stack developer who builds with AI. Currently a software developer intern at **D2L**, and open to **new grad software roles starting September 2027**.
 
-I build everything from AI-powered platforms and machine learning models to games and everyday tools. AI is part of how I build, not just what I build.
+I build everything from AI-powered platforms and machine learning models to games and everyday tools. I work across the backend, frontend, and the AI in between, and I care just as much about how it works as how it feels to use.
 
-I like shipping fast and building things people actually use, and I do my best work close to the user.
+AI is part of how I build, not just what I build. I work alongside AI agents every day to explore new codebases, plan changes, and test faster, so more of my time goes to the problems that actually matter.
+
+I like shipping fast and building things people actually use. Ten people or ten thousand, I do my best work close to the user, on problems that make me think a little.
 
 ---
 
