@@ -2,13 +2,34 @@
 
 **Monday's idea, Friday's launch 🚀**
 
-Full-stack developer who builds with AI. Currently a software developer intern at **D2L**, and open to **new grad software roles starting September 2027**.
+Full-stack developer who builds with AI. Previously a software developer intern at **D2L**, now back in school for CS + BBA at Wilfrid Laurier, and open to **new grad software roles starting September 2027**.
 
 I build everything from AI-powered platforms and machine learning models to games and everyday tools. I work across the backend, frontend, and the AI in between, and I care just as much about how it works as how it feels to use.
 
 AI is part of how I build, not just what I build. I work alongside AI agents every day to explore new codebases, plan changes, and test faster, so more of my time goes to the problems that actually matter.
 
 I like shipping fast and building things people actually use. Ten people or ten thousand, I do my best work close to the user, on problems that make me think a little.
+
+---
+
+## Things I've Built
+
+| Project | What it is | Try it |
+|---|---|---|
+| [Atrium](https://github.com/nakulpatel0306/atrium) | A local workbench for coding agents | [Site](https://nakulpatel0306.github.io/atrium/) |
+| [PromptCode](https://github.com/nakulpatel0306/promptcode) | LeetCode for AI-allowed interviews | [Live](https://nakulpatel0306.github.io/promptcode/) |
+| [Audible](https://github.com/nakulpatel0306/audible) | Reads your Sleeper fantasy league and calls the play | [Live](https://nakulpatel0306.github.io/audible/) |
+| [Halo](https://github.com/nakulpatel0306/halo) | A radial action ring for your Mac | [Site](https://nakulpatel0306.github.io/halo/) |
+| [Swish](https://github.com/nakulpatel0306/swish-nba-match-predictor) | NBA game outcome predictor | [Live](https://nakulpatel0306.github.io/swish-nba-match-predictor/) |
+| [Hoopdex](https://github.com/nakulpatel0306/hoopdex) | Every NBA player as a Pokémon | [Live](https://nakulpatel0306.github.io/hoopdex/) |
+| [Amber](https://github.com/nakulpatel0306/amber) | Culture-first job matching, built with a team | [Demo](https://nakulpatel0306.github.io/amber/) |
+| [Theme Forge](https://github.com/nakulpatel0306/theme-forge) | One palette for every dev tool | [Live](https://nakulpatel0306.github.io/theme-forge/) |
+| [Flux](https://github.com/nakulpatel0306/flux-stock-predictor) | Next-day stock forecasts trained in your browser | [Live](https://nakulpatel0306.github.io/flux-stock-predictor/) |
+| [WipeLock](https://github.com/nakulpatel0306/wipelock) | Locks your Mac's keyboard and trackpad while you clean | [Site](https://nakulpatel0306.github.io/wipelock/) |
+| [Echo](https://github.com/nakulpatel0306/spotify-echo-app) | Explore your Spotify listening stats | [Live](https://spotify-echo-app.vercel.app) |
+| [Click](https://github.com/nakulpatel0306/click-speed-typing-game) | A typing speed game with a keyboard that types along | [Play](https://nakulpatel0306.github.io/click-speed-typing-game/) |
+
+Smaller builds and coursework: [Cipher](https://github.com/nakulpatel0306/cipher-wordle-clone), a Wordle clone in C++ with Caesar cipher hints; an [A* puzzle solver](https://github.com/nakulpatel0306/a-search-puzzle-algorithm) ([demo](https://nakulpatel0306.github.io/a-search-puzzle-algorithm/)) and a [Sudoku CSP solver](https://github.com/nakulpatel0306/sudoku-csp-algorithm) ([demo](https://nakulpatel0306.github.io/sudoku-csp-algorithm/)); a [genetic algorithm optimizer](https://github.com/nakulpatel0306/artificial-intelligence-genetic-algorithm); and Java console [Checkers](https://github.com/nakulpatel0306/classic-checkers-console-game) and [Battleships](https://github.com/nakulpatel0306/battleships-console-game).
 
 ---
 
