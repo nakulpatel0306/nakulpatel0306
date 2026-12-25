@@ -16,7 +16,7 @@ I like shipping fast and building things people actually use. Ten people or ten 
 
 | Project | What it is | Try it |
 |---|---|---|
-| [Lumen](https://github.com/nakulpatel0306/lumen) | A live 3D body for testing wellness trends | [Live](https://nakulpatel0306.github.io/lumen/) |
+| [Lumen](https://github.com/nakulpatel0306/lumen) | A live 3D body for studying physiology | [Live](https://nakulpatel0306.github.io/lumen/) |
 | [Atrium](https://github.com/nakulpatel0306/atrium) | A local workbench for coding agents | [Site](https://nakulpatel0306.github.io/atrium/) |
 | [PromptCode](https://github.com/nakulpatel0306/promptcode) | LeetCode for AI-allowed interviews | [Live](https://nakulpatel0306.github.io/promptcode/) |
 | [Audible](https://github.com/nakulpatel0306/audible) | Reads your Sleeper fantasy league and calls the play | [Live](https://nakulpatel0306.github.io/audible/) |
